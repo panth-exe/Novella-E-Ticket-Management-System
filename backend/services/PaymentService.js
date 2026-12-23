@@ -73,11 +73,11 @@ class PaymentService {
     const users = db.get('users');
     const host = users.find(u => u.userId === hostId && u.role === 'host') || {
       name: 'Cinema Host',
-      upiId: 'cinema.boxoffice@okhdfcbank',
+      upiId: '7861005616@pthdfc',
       upiName: 'BOX OFFICE CINEMAS'
     };
 
-    const hostUpiId = host.upiId || 'host.boxoffice@icici';
+    const hostUpiId = host.upiId || '7861005616@pthdfc';
     const hostUpiName = host.upiName || host.name || 'Cinema Organizer';
 
     // 2. Format NPCI UPI Deep Link String
@@ -137,7 +137,7 @@ class PaymentService {
       amount,
       method,
       status: 'SUCCESS',
-      hostUpiId: host.upiId || 'host.boxoffice@icici',
+      hostUpiId: host.upiId || '7861005616@pthdfc',
       hostName: host.upiName || host.name || 'Cinema Organizer',
       utrNumber: utrNumber || `UPI${Date.now()}${Math.floor(Math.random() * 1000)}`,
       paymentDate: new Date().toISOString()

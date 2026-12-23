@@ -29,7 +29,7 @@ const initialData = {
       password: 'host123',
       phone: '+91 9811122233',
       role: 'host',
-      upiId: 'pvr.cinemas@icici',
+      upiId: '7861005616@pthdfc',
       upiName: 'PVR CINEMAS ENTERTAINMENT LTD',
       status: 'active',
       createdAt: '2026-01-12T10:00:00.000Z'
@@ -41,7 +41,7 @@ const initialData = {
       password: 'host123',
       phone: '+91 9822233344',
       role: 'host',
-      upiId: 'cinepolis.india@okhdfcbank',
+      upiId: '7861005616@pthdfc',
       upiName: 'CINEPOLIS INDIA PVT LTD',
       status: 'active',
       createdAt: '2026-01-15T10:00:00.000Z'
